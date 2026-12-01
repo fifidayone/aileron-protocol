@@ -1,88 +1,48 @@
-<a id="readme-top"></a>
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:F87171,100:FCD34D&height=220&section=header&text=Aileron%20Protocol&fontSize=70&fontAlignY=50&fontColor=FFF7ED" width="100%" alt="Aileron Protocol Banner" />
-</p>
-
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&size=20&pause=1000&color=e2c08a&center=true&vCenter=true&width=700&lines=Precision+flight+control+for+AI+agents;Stop+wasting+quota+on+debug+loops;Reduce+unnecessary+context+reading;Zero+planning+overhead+for+simple+tasks" alt="Typing SVG" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:F87171,100:FCD34D&height=200&section=header&text=Aileron%20Protocol&fontSize=64&fontAlignY=52&fontColor=FFF7ED" width="100%" alt="Aileron Protocol" />
 </p>
 
 <div align="center">
-  <a href="README.md"><img src="https://img.shields.io/badge/Language-English_🇺🇸-f4b393?style=for-the-badge&logo=translate&logoColor=black" alt="English"/></a>
-  <a href="README.th.md"><img src="https://img.shields.io/badge/Language-ภาษาไทย_🇹🇭-e8c5c8?style=for-the-badge&logo=translate&logoColor=black" alt="Thai"/></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/Language-English_🇺🇸-f4b393?style=for-the-badge&logo=translate&logoColor=black" alt="English" /></a>
+  <a href="README.th.md"><img src="https://img.shields.io/badge/Language-ภาษาไทย_🇹🇭-e8c5c8?style=for-the-badge&logo=translate&logoColor=black" alt="Thai" /></a>
 </div>
 
 <br />
 
 <div align="center">
+  <a href="https://github.com/fifidayone/aileron-protocol/releases"><img src="https://img.shields.io/badge/-v4.0.0-f87171?style=for-the-badge&logo=github&logoColor=black" alt="v4.0.0" /></a>
   <img src="https://img.shields.io/badge/-Antigravity_2.0-c3b1e1?style=for-the-badge&logo=google&logoColor=black" alt="Antigravity 2.0" />
+  <img src="https://img.shields.io/badge/-Gemini_4-fcd34d?style=for-the-badge&logo=googlegemini&logoColor=black" alt="Gemini 4" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/-CC_BY--NC--SA_4.0-e2c08a?style=for-the-badge&logo=creative-commons&logoColor=black" alt="CC BY-NC-SA 4.0" /></a>
 </div>
 
 <br />
 
-## Why Aileron?
-
-Vibe coding with Antigravity is powerful, but the default harness gets in the way more than you'd expect. Agents over-read context, create elaborate plans for minor edits, and get stuck retrying the same failing fix until they burn your quota.
+[`Aileron/GEMINI.md`](Aileron/GEMINI.md) is a global `GEMINI.md` ruleset for Antigravity 2.0 and **Gemini 4** (Hydrogen, Neon, Carbon). It works alongside Antigravity's native harness and sets explicit boundaries for everyday coding, `/swarm` sessions, and unattended runs (`/goal`, `/schedule`, workflows).
 
 <br />
 
-**Aileron Protocol** is a ready-made `GEMINI.md` for Antigravity 2.0. Drop it into a project or global config to keep the native capabilities while adding sharper boundaries for planning, debugging, tool cost, code changes, verification, and frontend work.
-
-<br />
-
-| Behavior         | Default Antigravity Experience                                        | With Aileron                                                                             |
-| :--------------- | :-------------------------------------------------------------------- | :--------------------------------------------------------------------------------------- |
-| **Planning**     | Routine work can expand into unnecessary plans and artifacts          | Skips ceremony for simple work; reserves formal planning for structural risk             |
-| **Context**      | Agents may inspect broadly before narrowing the task                  | Starts from target files, nearby code, config, and repository conventions                |
-| **Debugging**    | Repeated attempts can drift into speculative patching                 | Stops after 2 failed cycles on the same symptom and reports back                         |
-| **Safety**       | Shared behavior can change before its impact is fully traced          | Identifies callers and compatibility impact before changing shared APIs                  |
-| **Cost**         | Subagents and image generation can run when direct work is enough     | Requires cost-bearing tools to be explained and approved unless already requested        |
-| **Verification** | Tested results and reasonable assumptions can blur together           | Keeps verified, inferred, and unchecked claims strictly separate                         |
-| **Styling**      | Strong decorative defaults can produce repetitive AI-style interfaces | Prioritizes project design systems, structure, typography, spacing, and controlled color |
+| Section | Focus |
+| :--- | :--- |
+| **Scope** | Request precedence, subagent escalation, and non-blocking `/goal` & `/schedule` runs (`NEEDS APPROVAL:` / `BLOCKED`) |
+| **Safety** | Approval gates for dependencies, breaking changes, destructive ops, and external side effects; preserves pre-existing user diffs |
+| **Execution** | Read-only reviews and queries, codebase-first targeted reads, minimal diffs, and confirmation before custom subagents or schedules |
+| **Debug & Verify** | Repro or trace before editing, revert failed fixes, stop after 3 failed attempts, and run narrow checks after the final edit |
+| **Communication** | Verbatim strict output formats (`code-only`, `diff-only`, JSON), no filler, and exact change/check reporting on edits |
 
 > [!NOTE]
-> Aileron is fully compatible with all models on Antigravity 2.0. We recommend Gemini 3.5 Flash for the best balance of speed and reliability.
-
-### Built to steer, not replace
-
-Aileron does not replace Antigravity's System Harness, Tool Schemas, or Security Permissions. It applies strong local preferences where the harness leaves room for judgment, and yields cleanly when a system constraint takes precedence.
-
-The result is not a less capable agent. It is an agent that spends more of its capability on the task that was actually requested.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-## Repository Structure
-
-```text
-aileron-protocol/
-├── Aileron/
-│   └── GEMINI.md
-├── README.md
-├── README.th.md
-└── LICENSE
-```
+> Project rules, active slash commands, and `/swarm` protocols may override workflow, verification, or format defaults — never `## Safety`.
 
 ## Installation
 
-Install Aileron **globally** for all projects or **locally** for a specific workspace.
+Copy [`Aileron/GEMINI.md`](Aileron/GEMINI.md) to:
 
-### Global Setup
-
-Copy `Aileron/GEMINI.md` to your global configuration folder:
-
-- **Windows:** `%USERPROFILE%\.gemini\GEMINI.md`
-- **macOS / Linux:** `~/.gemini/GEMINI.md`
-
-### Workspace Setup
-
-Copy `Aileron/GEMINI.md` to the project root.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+| Scope | Path |
+| :--- | :--- |
+| Global (macOS / Linux) | `~/.gemini/GEMINI.md` |
+| Global (Windows) | `%USERPROFILE%\.gemini\GEMINI.md` |
+| Workspace | `<project-root>/GEMINI.md` |
 
 ## License
 
-This project is distributed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) License**. See [LICENSE](LICENSE) for details.
+[CC BY-NC-SA 4.0](LICENSE)
