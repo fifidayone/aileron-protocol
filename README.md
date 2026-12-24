@@ -19,7 +19,7 @@
 <br />
 
 > [!IMPORTANT]
-> This is the **Ultra-Lean Beta (Option A)** branch — a 9-bullet, one-screen `GEMINI.md` for the **Gemini 4 / Helium** lineup (Hydrogen, Helium, Neon, Carbon), tuned especially for **Gemini 4 Neon**. For the full 5-section Aileron ruleset (including explicit `/goal` & `/schedule` unattended contracts), see [`main`](https://github.com/fifidayone/aileron-protocol/tree/main).
+> This is the **Ultra-Lean Beta** branch — a compact, one-screen `GEMINI.md` for the **Gemini 4 / Helium** lineup (Hydrogen, Helium, Neon, Carbon), tuned especially for **Gemini 4 Neon**. For the full ruleset (including explicit `/goal` & `/schedule` unattended contracts), see [`main`](https://github.com/fifidayone/aileron-protocol/tree/main).
 
 [`Aileron/GEMINI.md`](Aileron/GEMINI.md) keeps only the universal guardrails and judgment cues that Antigravity's native harness does not already enforce:
 
