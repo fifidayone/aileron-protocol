@@ -12,14 +12,14 @@
 <div align="center">
   <a href="https://github.com/fifidayone/aileron-protocol/releases"><img src="https://img.shields.io/badge/-v4.2.0--beta.1_(Ultra--Lean)-f59e0b?style=for-the-badge&logo=github&logoColor=black" alt="v4.2.0-beta.1 (Ultra-Lean)" /></a>
   <img src="https://img.shields.io/badge/-Antigravity_2.0-c3b1e1?style=for-the-badge&logo=google&logoColor=black" alt="Antigravity 2.0" />
-  <img src="https://img.shields.io/badge/-Gemini_4_Neon-fcd34d?style=for-the-badge&logo=googlegemini&logoColor=black" alt="Gemini 4 Neon" />
+  <img src="https://img.shields.io/badge/-Gemini_Neon-fcd34d?style=for-the-badge&logo=googlegemini&logoColor=black" alt="Gemini Neon" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/-CC_BY--NC--SA_4.0-e2c08a?style=for-the-badge&logo=creative-commons&logoColor=black" alt="CC BY-NC-SA 4.0" /></a>
 </div>
 
 <br />
 
 > [!IMPORTANT]
-> นี่คือ branch **Ultra-Lean Beta** — `GEMINI.md` แบบกระชับจบในหน้าจอเดียวสำหรับตระกูล **Gemini 4 / Helium** (Hydrogen, Helium, Neon, Carbon) โดยปรับจูนให้เข้ากับ **Gemini 4 Neon** เป็นพิเศษ เพื่อลดภาระ thinking tokens และปลดล็อกประสิทธิภาพสูงสุด หากต้องการชุดกฎเต็ม (รวม contract ละเอียดสำหรับ `/goal` และ `/schedule`) ให้ดูที่ branch [`main`](https://github.com/fifidayone/aileron-protocol/tree/main)
+> นี่คือ branch **Ultra-Lean Beta** — `GEMINI.md` แบบกระชับจบในหน้าจอเดียวสำหรับ **Gemini** (Neon, Carbon, Helium, Hydrogen) โดยปรับจูนให้เข้ากับ **Gemini Neon** เป็นพิเศษ เพื่อลดภาระ thinking tokens และปลดล็อกประสิทธิภาพสูงสุด หากต้องการชุดกฎเต็ม (รวม contract ละเอียดสำหรับ `/goal` และ `/schedule`) ให้ดูที่ branch [`main`](https://github.com/fifidayone/aileron-protocol/tree/main)
 
 [`Aileron/GEMINI.md`](Aileron/GEMINI.md) เก็บเฉพาะรั้วความปลอดภัยและ judgment cues ที่ harness ของ Antigravity ไม่ได้บังคับไว้ให้:
 
