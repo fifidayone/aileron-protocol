@@ -18,7 +18,7 @@
 
 <br />
 
-[`Aileron/GEMINI.md`](Aileron/GEMINI.md) คือชุดกฎสำหรับวางใช้งานบน Antigravity 2.0 และ **Gemini 4** (Hydrogen, Neon, Carbon) ออกแบบให้ทำงานร่วมกับ harness ของระบบโดยไม่เขียนกฎซ้ำซ้อน รองรับครบทั้งงานทั่วไป, โหมด Orchestrator (`exit_plan_mode`), งาน `/swarm` และงานแบบ unattended (`/goal`, `/schedule`, workflows)
+[`Aileron/GEMINI.md`](Aileron/GEMINI.md) คือชุดกฎสำหรับวางใช้งานบน Antigravity 2.0 และตระกูล **Gemini 4 / Helium** (Hydrogen, Helium, Neon, Carbon) โดยปรับจูนให้เข้ากับ **Gemini 4 Neon** เป็นพิเศษ ออกแบบให้ทำงานร่วมกับ harness ของระบบโดยไม่เขียนกฎซ้ำซ้อน รองรับครบทั้งงานทั่วไป, โหมด Orchestrator (`exit_plan_mode`), งาน `/swarm` และงานแบบ unattended (`/goal`, `/schedule`, workflows)
 
 <br />
 
