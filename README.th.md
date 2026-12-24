@@ -19,7 +19,7 @@
 <br />
 
 > [!IMPORTANT]
-> นี่คือ branch **Ultra-Lean Beta (Option A)** — `GEMINI.md` แบบกระชับสุดขีด 9 ข้อจบในหน้าจอเดียวสำหรับตระกูล **Gemini 4 / Helium** (Hydrogen, Helium, Neon, Carbon) โดยปรับจูนให้เข้ากับ **Gemini 4 Neon** เป็นพิเศษ เพื่อลดภาระ thinking tokens และปลดล็อกประสิทธิภาพสูงสุด หากต้องการชุดกฎเต็ม 5 หมวด (รวม contract ละเอียดสำหรับ `/goal` และ `/schedule`) ให้ดูที่ branch [`main`](https://github.com/fifidayone/aileron-protocol/tree/main)
+> นี่คือ branch **Ultra-Lean Beta** — `GEMINI.md` แบบกระชับจบในหน้าจอเดียวสำหรับตระกูล **Gemini 4 / Helium** (Hydrogen, Helium, Neon, Carbon) โดยปรับจูนให้เข้ากับ **Gemini 4 Neon** เป็นพิเศษ เพื่อลดภาระ thinking tokens และปลดล็อกประสิทธิภาพสูงสุด หากต้องการชุดกฎเต็ม (รวม contract ละเอียดสำหรับ `/goal` และ `/schedule`) ให้ดูที่ branch [`main`](https://github.com/fifidayone/aileron-protocol/tree/main)
 
 [`Aileron/GEMINI.md`](Aileron/GEMINI.md) เก็บเฉพาะรั้วความปลอดภัยและ judgment cues ที่ harness ของ Antigravity ไม่ได้บังคับไว้ให้:
 
