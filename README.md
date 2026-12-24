@@ -27,7 +27,7 @@
 | **Scope** | Request precedence, Orchestrator (`exit_plan_mode`) & `/swarm` protocol overrides, direct flaw-flagging before proceeding, and non-blocking `/goal` & `/schedule` runs (`NEEDS APPROVAL:` / `BLOCKED`) |
 | **Safety** | Approval gates for dependencies, breaking changes, destructive ops, and external side effects; preserves pre-existing user diffs |
 | **Execution** | Read-only reviews and queries (with local non-mutating repros), Orchestrator `exit_plan_mode` handoff, judgment-based style matching (allowing broad refactors when requested), codebase-first reads, and confirmation before custom subagents or schedules |
-| **Debug & Verify** | Repro or trace before editing, revert failed fixes, stop when stuck without new signal, and run configured targeted tests, typecheck, and check-only lint/format (or scoped pre-commit) on changed files |
+| **Debug & Verify** | Repro or trace before editing, revert failed fixes, stop on ping-pong or stalled debug loops, and run configured targeted tests, typecheck, and check-only lint/format (or scoped pre-commit) on changed files |
 | **Communication** | Verbatim strict output formats (`code-only`, `diff-only`, JSON), no filler or boilerplate, plain uncertainty statements, depth/energy matching, and exact change/check reporting on edits |
 
 > [!TIP]
