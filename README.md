@@ -34,7 +34,7 @@
 > Project rules, active slash commands, `/swarm`, and plan/execute (`exit_plan_mode`) protocols may override workflow, verification, or format defaults — never `## Safety`.
 
 > [!TIP]
-> Want an ultra-minimal, one-screen ruleset (9 bullets across 3 sections) for Gemini 4 Neon? Check out the [`beta`](https://github.com/fifidayone/aileron-protocol/tree/beta) branch (`v4.2.0-beta.1`).
+> Want an ultra-lean, one-screen ruleset instead? Check out the [`beta`](https://github.com/fifidayone/aileron-protocol/tree/beta) branch.
 
 ## Installation
 
