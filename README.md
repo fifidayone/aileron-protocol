@@ -30,9 +30,6 @@
 | **Debug & Verify** | Repro or trace before editing, revert failed fixes, stop when stuck without new signal, and run configured targeted tests, typecheck, and check-only lint/format (or scoped pre-commit) on changed files |
 | **Communication** | Verbatim strict output formats (`code-only`, `diff-only`, JSON), no filler or boilerplate, plain uncertainty statements, depth/energy matching, and exact change/check reporting on edits |
 
-> [!NOTE]
-> Project rules, active slash commands, `/swarm`, and plan/execute (`exit_plan_mode`) protocols may override workflow, verification, or format defaults — never `## Safety`.
-
 > [!TIP]
 > Want an ultra-lean, one-screen ruleset instead? Check out the [`beta`](https://github.com/fifidayone/aileron-protocol/tree/beta) branch.
 
