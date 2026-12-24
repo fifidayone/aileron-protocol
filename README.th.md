@@ -34,7 +34,7 @@
 > กฎระดับโปรเจกต์, slash commands, โปรโตคอล `/swarm` และ plan/execute (`exit_plan_mode`) สามารถ override ค่าเริ่มต้นเรื่อง workflow, verification หรือ format ได้ ยกเว้น `## Safety`
 
 > [!TIP]
-> อยากลองเวอร์ชันกระชับสุดขีดแบบจบในหน้าจอเดียว (9 ข้อ 3 หมวด) สำหรับ Gemini 4 Neon ดูได้ที่ branch [`beta`](https://github.com/fifidayone/aileron-protocol/tree/beta) (`v4.2.0-beta.1`)
+> อยากลองเวอร์ชันกระชับสุดขีดแบบจบในหน้าจอเดียว ดูได้ที่ branch [`beta`](https://github.com/fifidayone/aileron-protocol/tree/beta)
 
 ## การติดตั้ง
 
