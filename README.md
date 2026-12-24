@@ -18,7 +18,7 @@
 
 <br />
 
-[`Aileron/GEMINI.md`](Aileron/GEMINI.md) is a global `GEMINI.md` ruleset for Antigravity 2.0 and **Gemini 4** (Hydrogen, Neon, Carbon). It works alongside Antigravity's native harness without duplicating built-in rules, supporting everyday coding, Orchestrator (`exit_plan_mode`), `/swarm` sessions, and unattended runs (`/goal`, `/schedule`, workflows).
+[`Aileron/GEMINI.md`](Aileron/GEMINI.md) is a global `GEMINI.md` ruleset for Antigravity 2.0 and the **Gemini 4 / Helium** lineup (Hydrogen, Helium, Neon, Carbon) — tuned especially for **Gemini 4 Neon**. It works alongside Antigravity's native harness without duplicating built-in rules, supporting everyday coding, Orchestrator (`exit_plan_mode`), `/swarm` sessions, and unattended runs (`/goal`, `/schedule`, workflows).
 
 <br />
 
