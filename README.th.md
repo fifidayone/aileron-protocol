@@ -30,9 +30,6 @@
 | **Debug & Verify** | ไล่ repro หรือ trace ให้เห็นปัญหาก่อนแก้ revert แนวทางที่แก้ไม่ผ่าน หยุดเมื่อตันจริงแบบไม่มีสัญญาณใหม่ และรัน configured checks บนไฟล์ที่แก้ (targeted tests, typecheck, check-only lint/format หรือ scoped pre-commit โดยไม่แก้ diff อื่น) |
 | **Communication** | ทำตาม strict format (`code-only`, `diff-only`, JSON) ตรงตามสั่ง ไม่เกริ่นนำ/ไม่ใส่ boilerplate บอกความไม่แน่ใจตรง ๆ ปรับความลึกและพลังให้เข้ากับโจทย์ และสรุปเฉพาะสิ่งที่แก้กับ check ที่รันจริง |
 
-> [!NOTE]
-> กฎระดับโปรเจกต์, slash commands, โปรโตคอล `/swarm` และ plan/execute (`exit_plan_mode`) สามารถ override ค่าเริ่มต้นเรื่อง workflow, verification หรือ format ได้ ยกเว้น `## Safety`
-
 > [!TIP]
 > อยากลองเวอร์ชันกระชับสุดขีดแบบจบในหน้าจอเดียว ดูได้ที่ branch [`beta`](https://github.com/fifidayone/aileron-protocol/tree/beta)
 
