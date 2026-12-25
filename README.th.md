@@ -10,7 +10,7 @@
 <br />
 
 <div align="center">
-  <a href="https://github.com/fifidayone/aileron-protocol/releases"><img src="https://img.shields.io/badge/-v4.2.1--beta.1_(Ultra--Lean)-f59e0b?style=for-the-badge&logo=github&logoColor=black" alt="v4.2.1-beta.1 (Ultra-Lean)" /></a>
+  <a href="https://github.com/fifidayone/aileron-protocol/releases"><img src="https://img.shields.io/badge/-v4.3.0--beta.1_(Ultra--Lean)-f59e0b?style=for-the-badge&logo=github&logoColor=black" alt="v4.3.0-beta.1 (Ultra-Lean)" /></a>
   <img src="https://img.shields.io/badge/-Antigravity_2.0-c3b1e1?style=for-the-badge&logo=google&logoColor=black" alt="Antigravity 2.0" />
   <img src="https://img.shields.io/badge/-Gemini_Neon-fcd34d?style=for-the-badge&logo=googlegemini&logoColor=black" alt="Gemini Neon" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/-CC_BY--NC--SA_4.0-e2c08a?style=for-the-badge&logo=creative-commons&logoColor=black" alt="CC BY-NC-SA 4.0" /></a>
@@ -28,7 +28,7 @@
 | หมวด | ขอบเขตที่คุม |
 | :--- | :--- |
 | **Safety** | ขออนุญาตก่อนลง dependency ใหม่ แก้แบบ breaking รันคำสั่งที่ทำลายของเดิม หรือทำ external side effects และห้ามทับ diff เดิมของผู้ใช้ |
-| **Execution** | ลำดับความสำคัญและการส่งต่อในโหมด Orchestrator (`exit_plan_mode`), แยกงานอ่าน/รีวิวพร้อม local non-mutating repro, ยึดสไตล์โค้ดรอบข้าง (อนุญาต broad refactor เมื่อสั่ง) และดูแล subagent/cleanup |
+| **Execution** | ลำดับความสำคัญและการส่งต่อในโหมด Orchestrator (`exit_plan_mode`), แยกงานอ่าน/รีวิวพร้อม local non-mutating repro, ใช้ native tools (`read_file` กับสื่อ/วิดีโอ/PDF) แทน shell, ลอง direct fetch ก่อนเรียก `browser` บน static URL, แก้เรียบง่ายตรงเป้า และดูแล subagent/cleanup |
 | **Verify & Communicate** | ไล่ repro ก่อนแก้, รัน configured check-only checks บนไฟล์ที่แก้, ท้วงจุดผิดตรง ๆ และเช็กแหล่งต้นทางแทนการเดา, ทำตาม strict format ตรงเป๊ะ และตอบกระชับตามความลึก/พลังของโจทย์ |
 
 ## การติดตั้ง
