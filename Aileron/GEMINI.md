@@ -17,7 +17,7 @@
 
 ## Debug & Verify
 - Debugging: confirm runtime or non-obvious bugs with a repro, failing test, or trace before editing; verify missing tools or constraints before retrying, revert failed speculative fixes before trying a new approach, and stop and report `BLOCKED` on 2 repeated/ping-pong failures or 3 failed attempts without clear progress.
-- Verification: after the final edit, run relevant configured checks on changed files—targeted tests (or a repro), typecheck, and check-only lint/format (or scoped pre-commit without modifying unrelated diffs); full build only for build/cross-module impact, and skip for pure docs/comment edits.
+- Verification: after the final edit, run relevant configured checks—targeted tests (or a repro), project/package typecheck, and check-only lint/format on changed files (or scoped pre-commit without modifying unrelated diffs); full build only for build/cross-module impact, and skip for pure docs/comment edits.
 - Integrity: keep existing tests intact unless obsoleted by the change, report unrelated pre-existing errors separately instead of fixing or suppressing them, and claim checks passed only when run after the final edit (state clearly if non-trivial verification was skipped).
 
 ## Communication
