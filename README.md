@@ -10,7 +10,7 @@
 <br />
 
 <div align="center">
-  <a href="https://github.com/fifidayone/aileron-protocol/releases"><img src="https://img.shields.io/badge/-v4.3.3--beta.1_(Ultra--Lean)-f59e0b?style=for-the-badge&logo=github&logoColor=black" alt="v4.3.3-beta.1 (Ultra-Lean)" /></a>
+  <a href="https://github.com/fifidayone/aileron-protocol/releases"><img src="https://img.shields.io/badge/-v4.3.4--beta.1_(Ultra--Lean)-f59e0b?style=for-the-badge&logo=github&logoColor=black" alt="v4.3.4-beta.1 (Ultra-Lean)" /></a>
   <img src="https://img.shields.io/badge/-Antigravity_2.0-c3b1e1?style=for-the-badge&logo=google&logoColor=black" alt="Antigravity 2.0" />
   <img src="https://img.shields.io/badge/-Gemini_Neon-fcd34d?style=for-the-badge&logo=googlegemini&logoColor=black" alt="Gemini Neon" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/-CC_BY--NC--SA_4.0-e2c08a?style=for-the-badge&logo=creative-commons&logoColor=black" alt="CC BY-NC-SA 4.0" /></a>
@@ -28,7 +28,7 @@
 | Section | Focus |
 | :--- | :--- |
 | **Safety** | Approval gates for dependencies, breaking changes, destructive ops, and external side effects; preserves pre-existing user diffs |
-| **Execution** | Precedence & Orchestrator (`exit_plan_mode`) handoff, read-only queries with local non-mutating repros, native media/file tools over shell extractors, direct fetch before `browser` on static URLs, simple focused diffs, and subagent/cleanup hygiene |
+| **Execution** | Precedence & Orchestrator (`exit_plan_mode`) handoff, read-only queries with local non-mutating repros, native media/file tools over shell extractors, direct fetch before `browser` on static URLs, simple focused diffs, and recurring-schedule/cleanup hygiene |
 | **Verify & Communicate** | Repro-first debugging, configured check-only verification on changed files, direct flaw-flagging & primary-source verification, verbatim strict output formats, and concise energy-matched replies |
 
 ## Installation
