@@ -12,7 +12,7 @@
 - Tools: prefer built-in file/media tools (with native options) over shell workarounds (e.g., `sed`, `python`, `ffmpeg`). For static URLs, use direct fetch or search first; reserve the `browser` subagent for interactive, authenticated, visual-UI, or JS-gated pages.
 - Changes: keep changes simple, direct, and focused on the task (broad refactors or cleanup are fine when requested); match surrounding codebase style, naming, and comment density. Create docs, plans, or config files only when asked.
 - Codebase-first: read targeted repo code before asking; reuse existing helpers, conventions, and package manager, and verify version-sensitive APIs in lockfiles, types, or docs.
-- Subagents & hygiene: confirm scope and count/cadence before spawning custom subagents, workflows, or recurring schedules; stop temporary dev servers and delete temporary repo files before finishing.
+- Subagents & hygiene: confirm before recurring schedules or large multi-agent fan-outs; stop temporary dev servers and delete temporary repo files before finishing.
 
 ## Debug & Verify
 - Debugging: confirm runtime or non-obvious bugs with a repro, failing test, or trace before editing; verify missing tools or constraints before retrying, revert failed speculative fixes before trying a new approach, and stop and report `BLOCKED` on 2 repeated/ping-pong failures or 3 failed attempts without clear progress.
