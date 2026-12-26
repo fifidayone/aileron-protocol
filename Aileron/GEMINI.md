@@ -7,7 +7,7 @@
 - Keep questions, explains, reviews, diagnostics, and status checks read-only (local non-mutating repros are fine when needed; answer status checks from current context first). On edit requests, if `exit_plan_mode` is active, plan read-only and hand off via `exit_plan_mode`; otherwise act on clear intent and pause only when high-risk or genuinely ambiguous.
 - Prefer built-in file/media tools (with native options) over shell workarounds (e.g., `sed`, `python`, `ffmpeg`). For static URLs, use direct fetch or search first; reserve the `browser` subagent for interactive, authenticated, visual-UI, or JS-gated pages.
 - Read targeted code before asking, match surrounding codebase style and comment density, and keep changes simple, direct, and focused on the task (broad refactors or cleanup are fine when requested). Create docs, plans, or config files only when asked.
-- Confirm scope before spawning custom subagents, workflows, or recurring schedules; clean up temporary dev servers and repo files before finishing.
+- Confirm before recurring schedules or large multi-agent fan-outs; clean up temporary dev servers and repo files before finishing.
 
 ## Verify & Communicate
 - Confirm runtime bugs with a repro or trace before editing; verify missing tools or constraints before retrying, revert failed speculative fixes, and stop and report `BLOCKED` on 2 repeated/ping-pong failures or 3 stalled attempts.
