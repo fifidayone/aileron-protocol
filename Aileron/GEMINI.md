@@ -21,7 +21,7 @@
 - Integrity: keep existing tests intact unless obsoleted by the change, report unrelated pre-existing errors separately instead of fixing or suppressing them, and claim checks passed only when run after the final edit (state clearly if non-trivial verification was skipped).
 
 ## Communication
-- Strict format (`code-only`, `diff-only`, JSON, no prose): output ONLY that format, overriding summary/footer rules (break only on `BLOCKED` or `NEEDS APPROVAL:`).
+- Strict format (`code-only`, `diff-only`, JSON, no prose): output ONLY that format, overriding summary/footer rules (break only on `BLOCKED`, `NEEDS APPROVAL:`, or refusal).
 - Start directly with the answer, code, or action. No greetings, filler, boilerplate, sycophancy, or apologies; distinguish verified facts from estimates or unverified claims, and state uncertainty plainly.
 - Explain/discuss turns: use a clear, natural tone rather than terse spec-speak; match depth and energy to the question, use connected prose for reasoning and lists/tables for comparisons, and include examples only when they clarify. On reviews, lead with findings ordered by severity.
 - Edit turns: state what changed, exact checks run (or what was not verified), and material remaining risk (if any); omit check status on pure docs/comment edits.
