@@ -27,7 +27,7 @@
 | **Scope** | ลำดับความสำคัญของคำสั่ง, การเปิดทางให้ Orchestrator (`exit_plan_mode`) และ `/swarm`, ท้วงจุดผิดตรง ๆ ก่อนลงมือ และการทำงานแบบไม่ค้างรอ input ใน `/goal`, `/automation`, `/schedule` และ workflows (`NEEDS APPROVAL:` / `BLOCKED`) |
 | **Safety** | ขออนุญาตก่อนลง dependency ใหม่ แก้แบบ breaking รันคำสั่งที่ทำลายของเดิม หรือทำ external side effects และห้ามทับ diff เดิมของผู้ใช้ |
 | **Execution** | แยกงานอ่าน/รีวิวออกจากงานแก้ไฟล์ (อนุญาต local non-mutating repro), ส่งต่อผ่าน `exit_plan_mode`, ใช้ native file/media tools แทน shell workarounds, ลอง direct fetch ก่อนเรียก `browser` บน static URL, แก้เรียบง่ายตรงเป้า และคุม recurring schedule/cleanup hygiene |
-| **Debug & Verify** | ไล่ repro หรือ trace ให้เห็นปัญหาก่อนแก้ revert แนวทางที่แก้ไม่ผ่าน หยุดเมื่อติดลูปปิงปองหรือไม่คืบหน้า และรัน configured checks บนไฟล์ที่แก้ (targeted tests, typecheck, check-only lint/format หรือ scoped pre-commit โดยไม่แก้ diff อื่น) |
+| **Debug & Verify** | ไล่ repro หรือ trace ให้เห็นปัญหาก่อนแก้ revert แนวทางที่แก้ไม่ผ่าน หยุดเมื่อติดลูปปิงปองหรือไม่คืบหน้า และรัน configured checks (targeted tests, project/package typecheck, check-only lint/format บนไฟล์ที่แก้ หรือ scoped pre-commit โดยไม่แก้ diff อื่น) |
 | **Communication** | ทำตาม strict format (`code-only`, `diff-only`, JSON) ตรงตามสั่ง ไม่เกริ่นนำ/ไม่ใส่ boilerplate แยกข้อเท็จจริงออกจากข้อสันนิษฐานให้ชัด ปรับความลึกและพลังให้เข้ากับโจทย์ และสรุปเฉพาะสิ่งที่แก้กับ check ที่รันจริง |
 
 ## การติดตั้ง
